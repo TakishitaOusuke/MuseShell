@@ -6,6 +6,10 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   build:
     runs-on: macos-latest
@@ -16,10 +20,10 @@ jobs:
       - name: Show Xcode version
         run: xcodebuild -version
 
-
       - name: Build (unsigned)
+        id: build
         run: |
-          set -euo pipefail
+          set -o pipefail
           xcodebuild clean build \
             -project MuseShell.xcodeproj \
             -scheme MuseShell \
@@ -29,7 +33,24 @@ jobs:
             CODE_SIGN_STYLE=Manual \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log
+
+      - name: Report build errors as issue
+        if: failure() && steps.build.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { grep -E "error:|warning: .*unused|BUILD FAILED" build.log | head -n 80 || true; } > errors.txt
+          python3 - <<'PY'
+          import json, urllib.request, os
+          body = open('errors.txt', encoding='utf-8', errors='replace').read().strip() or '(no error: lines found; see Actions log)'
+          payload = json.dumps({'title': 'Build failure diagnostics', 'body': '```\n' + body[:60000] + '\n```'}).encode()
+          req = urllib.request.Request('https://api.github.com/repos/${{ github.repository }}/issues', data=payload, method='POST')
+          req.add_header('Authorization', 'Bearer ' + os.environ['GH_TOKEN'])
+          req.add_header('Accept', 'application/vnd.github+json')
+          req.add_header('Content-Type', 'application/json')
+          print(urllib.request.urlopen(req).status)
+          PY
 
       - name: Package unsigned IPA
         run: |
