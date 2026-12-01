@@ -69,13 +69,13 @@ final class SpeechSynthService {
 /// ハプティクス。style: light / medium / heavy / success / warning / error / selection
 ///
 /// 重要: iPad には Taptic Engine が搭載されておらず、振動ハードウェア自体が存在しない
-/// （CHHapticEngine.capabilities().supportsHaptics == false。NativeProbe 実機検証で確認）。
+/// （CHHapticEngine.capabilitiesForHardware().supportsHaptics == false。NativeProbe 実機検証で確認）。
 /// そのため呼び出し前に必ず対応可否を確認し、非対応なら無言で no-op にせず
 /// 呼び出し側がユーザーへ知らせられるよう false を返す。
 enum HapticsHelper {
     /// このデバイスがハプティクスに対応しているか
     static var isSupported: Bool {
-        CHHapticEngine.capabilities().supportsHaptics
+        CHHapticEngine.capabilitiesForHardware().supportsHaptics
     }
 
     /// 非対応時にユーザーへ出す文言
