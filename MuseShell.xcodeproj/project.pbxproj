@@ -1,0 +1,294 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000078 /* MuseShellApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* MuseShellApp.swift */; };
+		000000000000000000000079 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* ContentView.swift */; };
+		00000000000000000000007A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* Theme.swift */; };
+		00000000000000000000007B /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000017 /* AppState.swift */; };
+		00000000000000000000007C /* KeyValueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* KeyValueStore.swift */; };
+		00000000000000000000007D /* NativeServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* NativeServices.swift */; };
+		00000000000000000000007E /* JSEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001A /* JSEngine.swift */; };
+		00000000000000000000007F /* PackageEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001B /* PackageEngine.swift */; };
+		000000000000000000000080 /* SamplePackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001C /* SamplePackage.swift */; };
+		000000000000000000000081 /* LauncherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001D /* LauncherView.swift */; };
+		000000000000000000000082 /* JSConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001E /* JSConsoleView.swift */; };
+		000000000000000000000083 /* ToolboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000001F /* ToolboxView.swift */; };
+		000000000000000000000084 /* ToolDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000020 /* ToolDevice.swift */; };
+		000000000000000000000085 /* ToolSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000021 /* ToolSpeech.swift */; };
+		000000000000000000000086 /* ToolMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* ToolMedia.swift */; };
+		000000000000000000000087 /* ToolDraw.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000023 /* ToolDraw.swift */; };
+		000000000000000000000088 /* WebTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000024 /* WebTabView.swift */; };
+		000000000000000000000089 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000025 /* SettingsView.swift */; };
+		0000000000000000000000F2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F1 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000006 /* MuseShell.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MuseShell.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000014 /* MuseShellApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuseShellApp.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* KeyValueStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyValueStore.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* NativeServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeServices.swift; sourceTree = "<group>"; };
+		00000000000000000000001A /* JSEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSEngine.swift; sourceTree = "<group>"; };
+		00000000000000000000001B /* PackageEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackageEngine.swift; sourceTree = "<group>"; };
+		00000000000000000000001C /* SamplePackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamplePackage.swift; sourceTree = "<group>"; };
+		00000000000000000000001D /* LauncherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherView.swift; sourceTree = "<group>"; };
+		00000000000000000000001E /* JSConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSConsoleView.swift; sourceTree = "<group>"; };
+		00000000000000000000001F /* ToolboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolboxView.swift; sourceTree = "<group>"; };
+		000000000000000000000020 /* ToolDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolDevice.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* ToolSpeech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolSpeech.swift; sourceTree = "<group>"; };
+		000000000000000000000022 /* ToolMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolMedia.swift; sourceTree = "<group>"; };
+		000000000000000000000023 /* ToolDraw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolDraw.swift; sourceTree = "<group>"; };
+		000000000000000000000024 /* WebTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebTabView.swift; sourceTree = "<group>"; };
+		000000000000000000000025 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0000000000000000000000F0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0000000000000000000000F1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000000E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 /* Main Group */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* MuseShell */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* MuseShell */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000014 /* MuseShellApp.swift */,
+				000000000000000000000015 /* ContentView.swift */,
+				000000000000000000000016 /* Theme.swift */,
+				000000000000000000000017 /* AppState.swift */,
+				000000000000000000000018 /* KeyValueStore.swift */,
+				000000000000000000000019 /* NativeServices.swift */,
+				00000000000000000000001A /* JSEngine.swift */,
+				00000000000000000000001B /* PackageEngine.swift */,
+				00000000000000000000001C /* SamplePackage.swift */,
+				00000000000000000000001D /* LauncherView.swift */,
+				00000000000000000000001E /* JSConsoleView.swift */,
+				00000000000000000000001F /* ToolboxView.swift */,
+				000000000000000000000020 /* ToolDevice.swift */,
+				000000000000000000000021 /* ToolSpeech.swift */,
+				000000000000000000000022 /* ToolMedia.swift */,
+				000000000000000000000023 /* ToolDraw.swift */,
+				000000000000000000000024 /* WebTabView.swift */,
+				000000000000000000000025 /* SettingsView.swift */,
+				0000000000000000000000F1 /* Assets.xcassets */,
+				0000000000000000000000F0 /* Info.plist */,
+			);
+			path = MuseShell;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* MuseShell.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000005 /* MuseShell */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000008 /* Build configuration list for PBXNativeTarget "MuseShell" */;
+			buildPhases = (
+				00000000000000000000000D /* Sources */,
+				00000000000000000000000E /* Frameworks */,
+				00000000000000000000000F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MuseShell;
+			productName = MuseShell;
+			productReference = 000000000000000000000006 /* MuseShell.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					000000000000000000000005 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000007 /* Build configuration list for PBXProject "MuseShell" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000005 /* MuseShell */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000000F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000F2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000078 /* MuseShellApp.swift in Sources */,
+				000000000000000000000079 /* ContentView.swift in Sources */,
+				00000000000000000000007A /* Theme.swift in Sources */,
+				00000000000000000000007B /* AppState.swift in Sources */,
+				00000000000000000000007C /* KeyValueStore.swift in Sources */,
+				00000000000000000000007D /* NativeServices.swift in Sources */,
+				00000000000000000000007E /* JSEngine.swift in Sources */,
+				00000000000000000000007F /* PackageEngine.swift in Sources */,
+				000000000000000000000080 /* SamplePackage.swift in Sources */,
+				000000000000000000000081 /* LauncherView.swift in Sources */,
+				000000000000000000000082 /* JSConsoleView.swift in Sources */,
+				000000000000000000000083 /* ToolboxView.swift in Sources */,
+				000000000000000000000084 /* ToolDevice.swift in Sources */,
+				000000000000000000000085 /* ToolSpeech.swift in Sources */,
+				000000000000000000000086 /* ToolMedia.swift in Sources */,
+				000000000000000000000087 /* ToolDraw.swift in Sources */,
+				000000000000000000000088 /* WebTabView.swift in Sources */,
+				000000000000000000000089 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		00000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		00000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MuseShell/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takishita.museshell;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		00000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MuseShell/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takishita.museshell;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000007 /* Build configuration list for PBXProject "MuseShell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000009 /* Debug */,
+				00000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000008 /* Build configuration list for PBXNativeTarget "MuseShell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000B /* Debug */,
+				00000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
